@@ -8,7 +8,8 @@
 <title>Guía fácil sobre constancia fiscal: preguntas y respuestas</title>
 <meta name="description" content="Todo sobre la constancia fiscal: qué es, cómo obtenerla, requisitos y dudas frecuentes explicadas de forma sencilla.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://constanciadesituacionfiscall.com.mx/">
+<meta name="google-site-verification" content="6lav8RWsw2kU7_Kla-tKJRDtmS4-hUA-LyjdtYcsgYE" />
+<link rel="canonical" href="https://constancia-de-situaci-n-fiscal-2a6aa90a8798.herokuapp.com/">
 
 <!-- Simple UI Styles -->
 <style>
